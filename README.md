@@ -1,7 +1,8 @@
 # Token Radar
 
-[![rank](https://make.fun/badge/token-radar-01/slmdio661-jpg/token-radar-01/rank.svg)](https://make.fun/bounty/token-radar-01)
-[![reward](https://make.fun/badge/token-radar-01/slmdio661-jpg/token-radar-01/reward.svg)](https://make.fun/bounty/token-radar-01)
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/slmdio661-jpg/token-radar-01/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/slmdio661-jpg/token-radar-01/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
 
 A radar for protocol token launches: every pre-token protocol in the snapshot, ranked by an
 implied value the snapshot's own live market calibrates, with a farm plan for each.
